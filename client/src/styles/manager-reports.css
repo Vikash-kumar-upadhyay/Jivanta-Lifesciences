@@ -1,0 +1,346 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   MANAGER REPORTS — PROFESSIONAL ERP UI
+========================================================= */
+
+.manager-reports-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 32px;
+  background: #f3f6fa;
+  color: #172b4d;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.manager-reports-header {
+  max-width: 1240px;
+  margin: 0 auto 24px;
+
+  padding: 22px 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(135deg, #0d2f52, #174f7c);
+  border: 1px solid #123f66;
+  border-radius: 14px;
+
+  box-shadow: 0 10px 26px rgba(15, 42, 68, 0.14);
+}
+
+.manager-reports-header h1 {
+  margin: 0 0 6px;
+
+  color: #ffffff;
+
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.manager-reports-header p {
+  margin: 0;
+
+  color: #c9d9e8;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.manager-reports-header .back-button {
+  flex-shrink: 0;
+
+  min-height: 38px;
+  padding: 0 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.manager-reports-header .back-button:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.manager-reports-content {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   REPORT GRID
+========================================================= */
+
+.reports-grid {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+
+  align-items: stretch;
+}
+
+/* =========================================================
+   REPORT CARD
+========================================================= */
+
+.report-card {
+  position: relative;
+
+  min-height: 170px;
+  box-sizing: border-box;
+
+  padding: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #dfe7ef;
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  box-shadow: 0 5px 16px rgba(15, 42, 68, 0.06);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* subtle top accent */
+
+.report-card::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: #155d86;
+}
+
+.report-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #cbd9e5;
+
+  box-shadow:
+    0 10px 24px rgba(15, 42, 68, 0.1);
+}
+
+/* =========================================================
+   REPORT TITLE
+========================================================= */
+
+.report-card h3 {
+  margin: 0 0 18px;
+
+  color: #53657a;
+
+  font-size: 12px;
+  line-height: 1.4;
+
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   REPORT VALUE
+========================================================= */
+
+.report-card strong {
+  display: block;
+
+  margin: 0 0 10px;
+
+  color: #155d86;
+
+  font-size: 34px;
+  line-height: 1;
+
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* =========================================================
+   REPORT DESCRIPTION
+========================================================= */
+
+.report-card p {
+  margin: 0;
+
+  color: #718096;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   LOADING / ERROR / EMPTY
+========================================================= */
+
+.manager-reports-content .users-message,
+.manager-reports-content .users-error {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 32px 22px;
+
+  border: 1px solid #dfe7ef;
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  color: #66788b;
+
+  text-align: center;
+  font-size: 13px;
+
+  box-shadow: 0 5px 16px rgba(15, 42, 68, 0.05);
+}
+
+.manager-reports-content .users-error {
+  border-color: #f0d0d0;
+  background: #fffafa;
+  color: #b42318;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+  .manager-reports-page {
+    padding: 24px;
+  }
+
+  .manager-reports-header,
+  .manager-reports-content {
+    max-width: 100%;
+  }
+
+  .reports-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+  .manager-reports-page {
+    padding: 18px;
+  }
+
+  .manager-reports-header {
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 20px;
+  }
+
+  .manager-reports-header h1 {
+    font-size: 23px;
+  }
+
+  .manager-reports-header p {
+    font-size: 12px;
+  }
+
+  .manager-reports-header .back-button {
+    width: 100%;
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .report-card {
+    min-height: 150px;
+    padding: 22px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+  .manager-reports-page {
+    padding: 12px;
+  }
+
+  .manager-reports-header {
+    padding: 18px;
+    margin-bottom: 16px;
+
+    border-radius: 11px;
+  }
+
+  .manager-reports-header h1 {
+    font-size: 21px;
+  }
+
+  .report-card {
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .report-card strong {
+    font-size: 31px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+button:focus-visible {
+  outline: 2px solid #4f8bb3;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .report-card,
+  .manager-reports-header .back-button {
+    transition: none;
+  }
+}

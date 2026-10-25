@@ -1,0 +1,1151 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   ADMIN INQUIRY / RFQ MANAGEMENT
+   PROFESSIONAL ERP / CRM UI
+========================================================= */
+
+.admin-inquiries-page {
+  min-height: 100vh;
+  background: #f3f6fa;
+  color: #173b63;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-inquiries-header {
+  min-height: 145px;
+  padding: 34px 5%;
+  background:
+    linear-gradient(
+      135deg,
+      #0f2945 0%,
+      #173f68 55%,
+      #1b527f 100%
+    );
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 25px rgba(15, 41, 69, 0.16);
+}
+
+.admin-inquiries-header h1 {
+  margin: 0 0 9px;
+  color: #ffffff;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.admin-inquiries-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   BACK TO DASHBOARD
+========================================================= */
+
+.back-dashboard-button {
+  min-width: 165px;
+  padding: 11px 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 9px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  backdrop-filter: blur(8px);
+}
+
+.back-dashboard-button:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.32);
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.admin-inquiries-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+
+  padding: 34px 5% 60px;
+}
+
+
+/* =========================================================
+   SUMMARY / KPI CARDS
+========================================================= */
+
+.inquiry-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.inquiry-summary-card {
+  position: relative;
+
+  min-height: 125px;
+  padding: 22px;
+
+  background: #ffffff;
+  border: 1px solid #e1e8ef;
+  border-radius: 14px;
+
+  box-shadow:
+    0 3px 10px rgba(15, 41, 69, 0.045),
+    0 10px 25px rgba(15, 41, 69, 0.035);
+
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.inquiry-summary-card::after {
+  content: "";
+
+  position: absolute;
+  right: -24px;
+  bottom: -30px;
+
+  width: 85px;
+  height: 85px;
+
+  border-radius: 50%;
+
+  background: rgba(18, 107, 158, 0.045);
+}
+
+.inquiry-summary-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #d2dfe9;
+
+  box-shadow:
+    0 8px 22px rgba(15, 41, 69, 0.08),
+    0 18px 35px rgba(15, 41, 69, 0.045);
+}
+
+.inquiry-summary-card span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #72869b;
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.inquiry-summary-card strong {
+  display: block;
+
+  color: #173f68;
+  font-size: 31px;
+  line-height: 1;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   KPI ACCENT COLORS
+========================================================= */
+
+.inquiry-summary-card.total {
+  border-top: 3px solid #173f68;
+}
+
+.inquiry-summary-card.new {
+  border-top: 3px solid #1684c4;
+}
+
+.inquiry-summary-card.in-progress {
+  border-top: 3px solid #d98b00;
+}
+
+.inquiry-summary-card.quoted {
+  border-top: 3px solid #7651c9;
+}
+
+.inquiry-summary-card.won {
+  border-top: 3px solid #1b9a59;
+}
+
+.inquiry-summary-card.lost {
+  border-top: 3px solid #d64545;
+}
+
+
+/* =========================================================
+   FILTER / CONTROL SECTION
+========================================================= */
+
+.inquiry-controls,
+.inquiries-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px auto;
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.inquiry-controls input,
+.inquiries-filters input,
+.inquiry-controls select,
+.inquiries-filters select {
+  width: 100%;
+  min-height: 46px;
+
+  padding: 0 15px;
+
+  background: #ffffff;
+  border: 1px solid #d8e2eb;
+  border-radius: 9px;
+
+  color: #173f68;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.inquiry-controls input::placeholder,
+.inquiries-filters input::placeholder {
+  color: #96a6b6;
+}
+
+.inquiry-controls input:focus,
+.inquiries-filters input:focus,
+.inquiry-controls select:focus,
+.inquiries-filters select:focus {
+  border-color: #1684c4;
+
+  box-shadow:
+    0 0 0 3px rgba(22, 132, 196, 0.09);
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   REFRESH BUTTON
+========================================================= */
+
+.refresh-inquiries-button {
+  min-height: 46px;
+
+  padding: 0 20px;
+
+  border: 1px solid #173f68;
+  border-radius: 9px;
+
+  background: #173f68;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.refresh-inquiries-button:hover {
+  background: #0f527d;
+  border-color: #0f527d;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 15px rgba(15, 82, 125, 0.18);
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.inquiry-table-section,
+.inquiries-table-container {
+  background: #ffffff;
+
+  border: 1px solid #dfe7ee;
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 15px rgba(15, 41, 69, 0.045),
+    0 15px 30px rgba(15, 41, 69, 0.025);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.inquiry-table-header,
+.inquiries-table-header {
+  padding: 21px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  background: #f8fafc;
+
+  border-bottom: 1px solid #e4eaf0;
+}
+
+.inquiry-table-header h2,
+.inquiries-table-header h2 {
+  margin: 0;
+
+  color: #173b63;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.inquiry-table-header p,
+.inquiries-table-header p {
+  margin: 5px 0 0;
+
+  color: #7b8da0;
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.inquiry-table-wrapper,
+.inquiries-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.inquiry-table,
+.inquiries-table {
+  width: 100%;
+  min-width: 1050px;
+
+  border-collapse: collapse;
+}
+
+.inquiry-table th,
+.inquiries-table th {
+  padding: 14px 18px;
+
+  background: #f5f8fb;
+
+  color: #657b91;
+
+  border-bottom: 1px solid #dfe7ee;
+
+  text-align: left;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+
+  white-space: nowrap;
+}
+
+.inquiry-table td,
+.inquiries-table td {
+  padding: 17px 18px;
+
+  color: #50677e;
+
+  border-bottom: 1px solid #edf1f5;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+}
+
+.inquiry-table tbody tr,
+.inquiries-table tbody tr {
+  transition: background 0.18s ease;
+}
+
+.inquiry-table tbody tr:hover,
+.inquiries-table tbody tr:hover {
+  background: #f8fbfd;
+}
+
+.inquiry-table tbody tr:last-child td,
+.inquiries-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   INQUIRY NUMBER
+========================================================= */
+
+.inquiry-number,
+.inquiry-id {
+  color: #126b9e;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   COMPANY / CONTACT
+========================================================= */
+
+.inquiry-company {
+  color: #173f68;
+
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.inquiry-contact {
+  margin-top: 4px;
+
+  color: #7c8ea1;
+
+  font-size: 12px;
+}
+
+.inquiry-table td strong,
+.inquiries-table td strong {
+  color: #173f68;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PRODUCT
+========================================================= */
+
+.inquiry-product {
+  color: #274d6d;
+  font-weight: 650;
+}
+
+.inquiry-product small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #8a9aaa;
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   COUNTRY
+========================================================= */
+
+.inquiry-country {
+  color: #536b82;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   QUANTITY
+========================================================= */
+
+.inquiry-quantity {
+  color: #173f68;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   STATUS SELECT
+========================================================= */
+
+.inquiries-status {
+  min-width: 125px;
+  height: 37px;
+
+  padding: 0 30px 0 12px;
+
+  border: 1px solid #d7e1e9;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #173f68;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+  outline: none;
+
+  transition: all 0.2s ease;
+}
+
+.inquiries-status:hover {
+  border-color: #b9ccd9;
+}
+
+.inquiries-status:focus {
+  border-color: #1684c4;
+
+  box-shadow:
+    0 0 0 3px rgba(22, 132, 196, 0.08);
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.status-badge,
+.inquiry-status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 80px;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+.status-new {
+  background: #e8f4fb;
+  color: #126b9e;
+}
+
+.status-in-progress {
+  background: #fff4df;
+  color: #a15c00;
+}
+
+.status-quoted {
+  background: #f2edff;
+  color: #6842b5;
+}
+
+.status-won {
+  background: #edf9f1;
+  color: #198754;
+}
+
+.status-lost {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.status-closed {
+  background: #f1f3f5;
+  color: #65717d;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.inquiry-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  white-space: nowrap;
+}
+
+.view-inquiry-button,
+.delete-inquiry-button,
+.inquiry-view-btn,
+.inquiry-delete-btn {
+  min-height: 35px;
+
+  padding: 0 13px;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 11px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.view-inquiry-button,
+.inquiry-view-btn {
+  background: #eaf4fb;
+  color: #126b9e;
+}
+
+.view-inquiry-button:hover,
+.inquiry-view-btn:hover {
+  background: #d9edf9;
+  transform: translateY(-1px);
+}
+
+.delete-inquiry-button,
+.inquiry-delete-btn {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.delete-inquiry-button:hover,
+.inquiry-delete-btn:hover {
+  background: #ffe1e1;
+  transform: translateY(-1px);
+}
+
+.delete-inquiry-button:disabled,
+.inquiry-delete-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* =========================================================
+   LOADING / EMPTY / ERROR
+========================================================= */
+
+.inquiry-loading,
+.inquiry-empty {
+  padding: 75px 30px;
+
+  text-align: center;
+}
+
+.inquiry-loading {
+  color: #74879a;
+  font-size: 14px;
+}
+
+.inquiry-empty h3 {
+  margin: 0 0 8px;
+
+  color: #173b63;
+  font-size: 18px;
+}
+
+.inquiry-empty p {
+  margin: 0;
+
+  color: #8192a4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   MODAL OVERLAY
+========================================================= */
+
+.inquiry-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  padding: 25px;
+
+  background: rgba(9, 28, 48, 0.62);
+
+  backdrop-filter: blur(6px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: inquiryOverlayFade 0.2s ease;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.inquiry-modal {
+  width: min(940px, 100%);
+  max-height: 91vh;
+
+  background: #ffffff;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 17px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 25px 70px rgba(4, 22, 40, 0.28),
+    0 5px 20px rgba(4, 22, 40, 0.12);
+
+  display: flex;
+  flex-direction: column;
+
+  animation: inquiryModalSlide 0.25s ease;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.inquiry-modal-header {
+  padding: 22px 28px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7fafc,
+      #eef5f9
+    );
+
+  border-bottom: 1px solid #dfe7ee;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.inquiry-modal-header h2 {
+  margin: 0 0 5px;
+
+  color: #173b63;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.inquiry-modal-header p {
+  margin: 0;
+
+  color: #788b9e;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   MODAL CLOSE
+========================================================= */
+
+.inquiry-modal-close,
+.close-inquiry-modal {
+  width: 35px;
+  height: 35px;
+
+  border: 1px solid #d8e3eb;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #63788d;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.2s ease;
+}
+
+.inquiry-modal-close:hover,
+.close-inquiry-modal:hover {
+  background: #edf4f8;
+  color: #173f68;
+}
+
+
+/* =========================================================
+   MODAL BODY
+========================================================= */
+
+.inquiry-modal-body {
+  padding: 26px 28px;
+
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+  scrollbar-color: #c5d3df transparent;
+}
+
+
+/* =========================================================
+   DETAIL GRID
+========================================================= */
+
+.inquiry-detail-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 13px;
+
+  margin-bottom: 24px;
+}
+
+.inquiry-detail-grid > div {
+  padding: 16px 17px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e1e9f0;
+  border-radius: 10px;
+
+  transition: border-color 0.2s ease;
+}
+
+.inquiry-detail-grid > div:hover {
+  border-color: #cfdee8;
+}
+
+.inquiry-detail-grid span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #7a8ea2;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.inquiry-detail-grid strong {
+  display: block;
+
+  color: #173f68;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.5;
+
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   REQUIREMENT SECTION
+========================================================= */
+
+.inquiry-requirement-section {
+  margin-top: 6px;
+}
+
+.inquiry-requirement-section h3,
+.requirement-section h3 {
+  margin: 0 0 10px;
+
+  color: #173f68;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.requirement-box {
+  min-height: 90px;
+
+  padding: 17px 18px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e1e9f0;
+  border-radius: 10px;
+
+  color: #455f77;
+
+  font-size: 13px;
+  line-height: 1.75;
+
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+========================================================= */
+
+.inquiry-modal-footer {
+  padding: 17px 28px;
+
+  background: #f8fafc;
+
+  border-top: 1px solid #e2e9ef;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.close-modal-button {
+  min-width: 105px;
+
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #173f68;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.close-modal-button:hover {
+  background: #0f527d;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 12px rgba(15, 82, 125, 0.18);
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes inquiryOverlayFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes inquiryModalSlide {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1250px) {
+  .inquiry-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .admin-inquiries-content {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .admin-inquiries-header {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+  .admin-inquiries-header {
+    min-height: auto;
+
+    padding-top: 28px;
+    padding-bottom: 28px;
+
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .back-dashboard-button {
+    width: 100%;
+  }
+
+  .inquiry-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inquiry-controls,
+  .inquiries-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .refresh-inquiries-button {
+    width: 100%;
+  }
+
+  .inquiry-table-header,
+  .inquiries-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .inquiry-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 560px) {
+  .admin-inquiries-header {
+    padding: 25px 18px;
+  }
+
+  .admin-inquiries-header h1 {
+    font-size: 25px;
+  }
+
+  .admin-inquiries-content {
+    padding: 22px 15px 40px;
+  }
+
+  .inquiry-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .inquiry-summary-card {
+    min-height: 105px;
+  }
+
+  .inquiry-summary-card strong {
+    font-size: 28px;
+  }
+
+  .inquiry-table-header,
+  .inquiries-table-header {
+    padding: 18px;
+  }
+
+  .inquiry-modal-overlay {
+    padding: 10px;
+  }
+
+  .inquiry-modal {
+    max-height: 94vh;
+    border-radius: 14px;
+  }
+
+  .inquiry-modal-header {
+    padding: 18px 20px;
+  }
+
+  .inquiry-modal-header h2 {
+    font-size: 18px;
+  }
+
+  .inquiry-modal-body {
+    padding: 20px;
+  }
+
+  .inquiry-modal-footer {
+    padding: 15px 20px;
+  }
+
+  .close-modal-button {
+    width: 100%;
+  }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(22, 132, 196, 0.16);
+  outline-offset: 1px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,889 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   ADMIN USER MANAGEMENT
+========================================================= */
+
+.users-page {
+  min-height: 100vh;
+  background: #eef3f8;
+  color: #17375f;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.users-header {
+  min-height: 82px;
+
+  padding: 16px 5%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #092d4d 0%,
+      #104d73 65%,
+      #0a6e98 100%
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  box-shadow:
+    0 5px 20px rgba(9, 45, 77, 0.18);
+}
+
+
+.users-header h1 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 27px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.4px;
+}
+
+
+.users-header p {
+  margin: 5px 0 0;
+
+  color: rgba(255, 255, 255, 0.68);
+
+  font-size: 13px;
+}
+
+
+.back-button {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 8px;
+
+  padding: 10px 18px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+
+.back-button:hover {
+  background: rgba(255, 255, 255, 0.18);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.users-content {
+  width: 90%;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 32px 0 70px;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.users-topbar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 25px;
+
+  margin-bottom: 22px;
+}
+
+
+.users-topbar h2 {
+  margin: 0 0 5px;
+
+  color: #153d60;
+
+  font-size: 26px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.4px;
+}
+
+
+.users-topbar p {
+  margin: 0;
+
+  color: #71849a;
+
+  font-size: 13px;
+}
+
+
+.users-topbar p strong {
+  color: #087eaf;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   ADD USER BUTTON
+========================================================= */
+
+.add-user-button {
+  border: none;
+
+  border-radius: 8px;
+
+  padding: 12px 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #123f66,
+      #087ca9
+    );
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 18px rgba(8, 108, 151, 0.18);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.add-user-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 11px 25px rgba(8, 108, 151, 0.24);
+}
+
+
+/* =========================================================
+   TABLE CONTAINER
+========================================================= */
+
+.users-table-container {
+  width: 100%;
+
+  overflow-x: auto;
+
+  background: #ffffff;
+
+  border: 1px solid #d9e3ec;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 10px 30px rgba(25, 59, 88, 0.07);
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.users-table {
+  width: 100%;
+
+  min-width: 760px;
+
+  border-collapse: collapse;
+}
+
+
+.users-table thead {
+  background: #f1f6fa;
+}
+
+
+.users-table th {
+  padding: 15px 17px;
+
+  border-bottom: 1px solid #dce6ed;
+
+  color: #526b82;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  text-align: left;
+
+  letter-spacing: 0.8px;
+
+  text-transform: uppercase;
+}
+
+
+.users-table td {
+  padding: 16px 17px;
+
+  border-bottom: 1px solid #edf1f4;
+
+  color: #64798d;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+}
+
+
+.users-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+
+.users-table tbody tr:hover {
+  background: #f8fbfd;
+}
+
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   TABLE INDEX
+========================================================= */
+
+.users-table td:first-child {
+  width: 55px;
+
+  color: #9aabba;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   USER NAME
+========================================================= */
+
+.users-table .user-name {
+  color: #173f61;
+
+  font-weight: 750;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   ROLE BADGES
+========================================================= */
+
+.role-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-width: 78px;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  text-transform: capitalize;
+}
+
+
+.role-badge.admin {
+  background: #e8eef8;
+
+  color: #254e86;
+}
+
+
+.role-badge.manager {
+  background: #e8f6f8;
+
+  color: #087b91;
+}
+
+
+.role-badge.employee {
+  background: #edf7ef;
+
+  color: #21804e;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.user-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+.edit-button,
+.delete-button {
+  border: none;
+
+  padding: 8px 13px;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.edit-button {
+  background: #e6f3fa;
+
+  color: #0875a5;
+}
+
+
+.edit-button:hover {
+  background: #cfeaf5;
+
+  transform: translateY(-1px);
+}
+
+
+.delete-button {
+  background: #fff0f0;
+
+  color: #c23b3b;
+}
+
+
+.delete-button:hover {
+  background: #ffe0e0;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.users-message {
+  padding: 55px 25px;
+
+  border: 1px solid #dce6ed;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  color: #71849a;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  box-shadow:
+    0 10px 30px rgba(25, 59, 88, 0.06);
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.users-error {
+  margin-bottom: 20px;
+
+  padding: 14px 16px;
+
+  border: 1px solid #f0cccc;
+
+  border-radius: 9px;
+
+  background: #fff4f4;
+
+  color: #ae3c3c;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   NO USERS
+========================================================= */
+
+.no-users {
+  padding: 55px 20px !important;
+
+  color: #7b8c9c !important;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CLICKABLE CARD
+========================================================= */
+
+.clickable-card {
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.clickable-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 28px rgba(25, 59, 88, 0.1);
+}
+
+
+/* =========================================================
+   ADD / EDIT MODAL OVERLAY
+========================================================= */
+
+.add-user-overlay,
+.edit-user-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 1000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px;
+
+  background:
+    rgba(7, 31, 51, 0.62);
+
+  backdrop-filter: blur(4px);
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.add-user-modal,
+.edit-user-modal {
+  width: 100%;
+
+  max-width: 540px;
+
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border: 1px solid #dce6ed;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 30px 70px rgba(7, 31, 51, 0.25);
+
+  animation: userModalIn 0.2s ease;
+}
+
+
+@keyframes userModalIn {
+  from {
+    opacity: 0;
+
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.modal-header {
+  padding: 24px 26px;
+
+  border-bottom: 1px solid #e1e9ef;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4f9fc,
+      #ffffff
+    );
+
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+
+.modal-header h2 {
+  margin: 0;
+
+  color: #173f61;
+
+  font-size: 21px;
+
+  font-weight: 800;
+}
+
+
+.modal-header p {
+  margin: 5px 0 0;
+
+  color: #7a8c9e;
+
+  font-size: 12px;
+}
+
+
+.close-modal {
+  width: 34px;
+
+  height: 34px;
+
+  flex-shrink: 0;
+
+  border: 1px solid #dce5eb;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #718397;
+
+  font-size: 21px;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+
+.close-modal:hover {
+  border-color: #bfd1dc;
+
+  background: #eef6fa;
+
+  color: #173f61;
+}
+
+
+/* =========================================================
+   MODAL FORM
+========================================================= */
+
+.add-user-modal form,
+.edit-user-modal form {
+  padding: 26px;
+}
+
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #3c5972;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+
+.form-group input,
+.form-group select {
+  width: 100%;
+
+  height: 46px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d7e2e9;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfdfe;
+
+  color: #173f61;
+
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #62b1d1;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 126, 184, 0.08);
+}
+
+
+.form-group input::placeholder {
+  color: #a2afba;
+}
+
+
+/* =========================================================
+   FORM ERROR
+========================================================= */
+
+.form-error,
+.edit-error {
+  margin-bottom: 18px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #efcccc;
+
+  border-radius: 8px;
+
+  background: #fff4f4;
+
+  color: #ae3d3d;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   MODAL BUTTON AREA
+========================================================= */
+
+.add-user-modal form button,
+.edit-user-modal form button {
+  min-height: 45px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+}
+
+
+.add-user-modal form button[type="submit"],
+.edit-user-modal form button[type="submit"] {
+  width: 100%;
+
+  border: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      #123f66,
+      #087ca9
+    );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 7px 18px rgba(8, 108, 151, 0.15);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.add-user-modal form button[type="submit"]:hover,
+.edit-user-modal form button[type="submit"]:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 23px rgba(8, 108, 151, 0.22);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .users-header {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .users-content {
+    width: 92%;
+  }
+
+}
+
+
+@media (max-width: 768px) {
+
+  .users-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 18px;
+  }
+
+
+  .back-button {
+    width: 100%;
+  }
+
+
+  .users-content {
+    padding: 25px 0 55px;
+  }
+
+
+  .users-topbar {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 17px;
+  }
+
+
+  .add-user-button {
+    width: 100%;
+  }
+
+
+  .users-table-container {
+    border-radius: 12px;
+  }
+
+
+  .users-table {
+    min-width: 720px;
+  }
+
+}
+
+
+@media (max-width: 520px) {
+
+  .users-header h1 {
+    font-size: 23px;
+  }
+
+
+  .users-header p {
+    font-size: 12px;
+  }
+
+
+  .users-topbar h2 {
+    font-size: 23px;
+  }
+
+
+  .add-user-modal,
+  .edit-user-modal {
+    max-height: 94vh;
+
+    border-radius: 13px;
+  }
+
+
+  .modal-header {
+    padding: 20px;
+  }
+
+
+  .add-user-modal form,
+  .edit-user-modal form {
+    padding: 20px;
+  }
+
+}

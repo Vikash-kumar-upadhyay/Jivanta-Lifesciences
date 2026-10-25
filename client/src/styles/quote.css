@@ -1,0 +1,785 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   PUBLIC QUOTE / RFQ PAGE
+   PROFESSIONAL PHARMACEUTICAL EXPORT UI
+========================================================= */
+
+.quote-page {
+  width: 100%;
+  min-height: 100vh;
+
+  background: #f3f6f9;
+
+  color: #173f61;
+}
+
+/* =========================================================
+   QUOTE HERO
+========================================================= */
+
+.quote-hero {
+  position: relative;
+
+  width: 100%;
+  min-height: 430px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0;
+
+  overflow: hidden;
+
+  border-bottom: 1px solid #123f5f;
+
+  background:
+    linear-gradient(
+      110deg,
+      #052d4a 0%,
+      #084c72 55%,
+      #0b5f8d 100%
+    );
+}
+
+/* Large decorative circle */
+
+.quote-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 560px;
+  height: 560px;
+
+  right: -230px;
+  top: -260px;
+
+  border: 85px solid rgba(255, 255, 255, 0.055);
+
+  border-radius: 50%;
+}
+
+/* Small decorative circle */
+
+.quote-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  right: 120px;
+  bottom: -190px;
+
+  border: 55px solid rgba(255, 255, 255, 0.045);
+
+  border-radius: 50%;
+}
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.quote-hero-content {
+  position: relative;
+
+  z-index: 2;
+
+  width: 90%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  padding: 82px 0;
+}
+
+/* =========================================================
+   HERO BADGE
+========================================================= */
+
+.quote-hero .hero-badge {
+  display: inline-flex;
+
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 18px;
+
+  padding: 8px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.20);
+
+  border-radius: 6px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #b9e6fa;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.6px;
+
+  text-transform: uppercase;
+}
+
+.quote-hero .hero-badge::before {
+  content: "";
+
+  width: 24px;
+  height: 2px;
+
+  border-radius: 10px;
+
+  background: #70c5e8;
+}
+
+/* =========================================================
+   HERO TITLE
+========================================================= */
+
+.quote-hero h1 {
+  max-width: 850px;
+
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: clamp(40px, 5vw, 54px);
+
+  line-height: 1.08;
+
+  font-weight: 800;
+
+  letter-spacing: -1.3px;
+}
+
+/* =========================================================
+   HERO DESCRIPTION
+========================================================= */
+
+.quote-hero p {
+  max-width: 720px;
+
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 17px;
+
+  line-height: 1.75;
+}
+
+/* =========================================================
+   MAIN QUOTE SECTION
+========================================================= */
+
+.quote-section {
+  width: 100%;
+
+  padding: 72px 0 90px;
+
+  background: #f3f6f9;
+}
+
+/* =========================================================
+   QUOTE CONTAINER
+========================================================= */
+
+.quote-container {
+  width: 90%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.82fr)
+    minmax(0, 1.18fr);
+
+  gap: 55px;
+
+  align-items: start;
+}
+
+/* =========================================================
+   LEFT INFORMATION
+========================================================= */
+
+.quote-info {
+  padding: 28px 8px;
+}
+
+.quote-info .section-label {
+  display: inline-block;
+
+  margin-bottom: 11px;
+
+  color: #0b83bd;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.7px;
+
+  text-transform: uppercase;
+}
+
+.quote-info h2 {
+  margin: 0 0 15px;
+
+  color: #173f68;
+
+  font-size: 34px;
+
+  line-height: 1.18;
+
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+}
+
+.quote-info > p {
+  max-width: 520px;
+
+  margin: 0 0 34px;
+
+  color: #667d97;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+/* =========================================================
+   QUOTE POINTS
+========================================================= */
+
+.quote-points {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.quote-points > div {
+  position: relative;
+
+  padding: 17px 18px 17px 20px;
+
+  border: 1px solid #dfe9ef;
+
+  border-left: 3px solid #0b83bd;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 18px rgba(20, 55, 80, 0.045);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.quote-points > div:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 24px rgba(20, 55, 80, 0.075);
+}
+
+.quote-points strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #173f68;
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.quote-points span {
+  display: block;
+
+  color: #7186a0;
+
+  font-size: 13px;
+
+  line-height: 1.55;
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.quote-form-card {
+  position: relative;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 36px;
+
+  border: 1px solid #dce6ed;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 12px 38px rgba(24, 55, 85, 0.075);
+}
+
+.quote-form-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 32px;
+  right: 32px;
+
+  height: 3px;
+
+  border-radius: 0 0 5px 5px;
+
+  background: #0b83bd;
+}
+
+/* =========================================================
+   SUCCESS MESSAGE
+========================================================= */
+
+.quote-form-card .success-message {
+  margin-bottom: 24px;
+
+  padding: 14px 16px;
+
+  border: 1px solid #b8dfc6;
+
+  border-radius: 9px;
+
+  background: #f1fbf4;
+
+  color: #166534;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+.quote-form-card .error-message {
+  margin-bottom: 24px;
+
+  padding: 14px 16px;
+
+  border: 1px solid #f0cccc;
+
+  border-radius: 9px;
+
+  background: #fff7f7;
+
+  color: #a33d3d;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+/* =========================================================
+   FORM ROW
+========================================================= */
+
+.quote-form-card .form-row {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.quote-form-card .form-group {
+  width: 100%;
+
+  margin-bottom: 20px;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.quote-form-card .form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #173f68;
+
+  font-size: 12px;
+
+  font-weight: 800;
+}
+
+/* =========================================================
+   INPUT / TEXTAREA / SELECT
+========================================================= */
+
+.quote-form-card .form-group input,
+.quote-form-card .form-group textarea,
+.quote-form-card .form-group select {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d5e0e8;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #17375f;
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+/* =========================================================
+   INPUT / SELECT
+========================================================= */
+
+.quote-form-card .form-group input,
+.quote-form-card .form-group select {
+  height: 52px;
+
+  padding: 0 14px;
+}
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.quote-form-card .form-group textarea {
+  min-height: 140px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.quote-form-card .form-group input::placeholder,
+.quote-form-card .form-group textarea::placeholder {
+  color: #96a5b4;
+}
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+.quote-form-card .form-group input:focus,
+.quote-form-card .form-group textarea:focus,
+.quote-form-card .form-group select:focus {
+  border-color: #0b83bd;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 4px rgba(11, 131, 189, 0.09);
+}
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.quote-form-card .form-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  align-items: center;
+
+  gap: 11px;
+
+  margin-top: 6px;
+
+  padding-top: 8px;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.quote-form-card .primary-button,
+.quote-form-card .secondary-button {
+  min-height: 46px;
+
+  padding: 0 23px;
+
+  border-radius: 8px;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.quote-form-card .primary-button {
+  border: 1px solid #096891;
+
+  background: #096b9d;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 6px 16px rgba(9, 107, 157, 0.16);
+}
+
+.quote-form-card .primary-button:hover {
+  background: #075b87;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 21px rgba(9, 107, 157, 0.21);
+}
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.quote-form-card .secondary-button {
+  border: 1px solid #d2dce5;
+
+  background: #f5f8fa;
+
+  color: #35516e;
+}
+
+.quote-form-card .secondary-button:hover {
+  border-color: #c4d3dd;
+
+  background: #eaf1f5;
+
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   DISABLED BUTTON
+========================================================= */
+
+.quote-form-card button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+  .quote-container {
+    grid-template-columns: 1fr;
+
+    gap: 35px;
+  }
+
+  .quote-info {
+    padding: 0;
+  }
+
+  .quote-info h2 {
+    font-size: 30px;
+  }
+
+  .quote-info > p {
+    max-width: 700px;
+  }
+
+  .quote-form-card {
+    padding: 32px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+  .quote-hero {
+    min-height: 380px;
+  }
+
+  .quote-hero-content {
+    width: 92%;
+
+    padding: 65px 0;
+  }
+
+  .quote-hero h1 {
+    font-size: 36px;
+  }
+
+  .quote-hero p {
+    font-size: 15px;
+  }
+
+  .quote-section {
+    padding: 48px 0 60px;
+  }
+
+  .quote-container {
+    width: 92%;
+  }
+
+  .quote-info h2 {
+    font-size: 28px;
+  }
+
+  .quote-points {
+    gap: 11px;
+  }
+
+  .quote-points > div {
+    padding: 15px 16px 15px 18px;
+  }
+
+  .quote-form-card {
+    padding: 28px 18px;
+
+    border-radius: 13px;
+  }
+
+  .quote-form-card::before {
+    left: 20px;
+    right: 20px;
+  }
+
+  .quote-form-card .form-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .quote-form-card .form-actions {
+    flex-direction: column-reverse;
+
+    align-items: stretch;
+  }
+
+  .quote-form-card .primary-button,
+  .quote-form-card .secondary-button {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+  .quote-hero-content {
+    width: 94%;
+  }
+
+  .quote-hero h1 {
+    font-size: 32px;
+  }
+
+  .quote-hero p {
+    font-size: 14px;
+  }
+
+  .quote-container {
+    width: 94%;
+  }
+
+  .quote-form-card {
+    padding: 25px 15px;
+  }
+
+  .quote-form-card .form-group input,
+  .quote-form-card .form-group select {
+    height: 49px;
+  }
+
+  .quote-form-card .form-group textarea {
+    min-height: 125px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.quote-form-card button:focus-visible,
+.quote-form-card input:focus-visible,
+.quote-form-card select:focus-visible,
+.quote-form-card textarea:focus-visible {
+  outline: 3px solid rgba(11, 131, 189, 0.16);
+
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quote-points > div,
+  .quote-form-card button {
+    transition: none;
+  }
+
+  .quote-points > div:hover,
+  .quote-form-card button:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,653 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   EXPORT MARKETS — PROFESSIONAL CORPORATE UI
+========================================================= */
+
+.export-markets-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f6fa;
+  color: #173f68;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.export-markets-hero {
+  position: relative;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      135deg,
+      #061f38 0%,
+      #0b4166 48%,
+      #087eaa 100%
+    );
+}
+
+.export-markets-hero::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  right: -150px;
+  top: -170px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.export-markets-hero::after {
+  content: "";
+  position: absolute;
+  width: 760px;
+  height: 760px;
+  right: -270px;
+  top: -290px;
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  border-radius: 50%;
+}
+
+.export-markets-hero-content {
+  position: relative;
+  z-index: 3;
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 105px 0;
+}
+
+.export-markets-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  margin-bottom: 24px;
+  padding: 7px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.075);
+  color: #d8f4ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.export-markets-hero h1 {
+  max-width: 900px;
+  margin: 0 0 24px;
+  color: #ffffff;
+  font-size: clamp(44px, 5vw, 60px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.export-markets-hero p {
+  max-width: 750px;
+  margin: 0;
+  color: #d3e8f3;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   ORBITS
+========================================================= */
+
+.export-markets-orbit {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.export-orbit-one {
+  width: 570px;
+  height: 570px;
+  right: -145px;
+  top: -120px;
+}
+
+.export-orbit-two {
+  width: 350px;
+  height: 350px;
+  right: 70px;
+  bottom: -205px;
+}
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.export-markets-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.export-markets-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #087eb8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.export-markets-intro {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.export-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 90px;
+  align-items: start;
+}
+
+.export-intro-grid h2,
+.export-markets-heading h2,
+.export-capabilities-content h2 {
+  margin: 0;
+  color: #173f68;
+  font-size: clamp(32px, 3vw, 42px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.export-intro-grid p {
+  margin: 0 0 18px;
+  color: #667d97;
+  font-size: 15.5px;
+  line-height: 1.9;
+}
+
+.export-intro-grid p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   REGIONS
+========================================================= */
+
+.export-markets-regions {
+  padding: 100px 0;
+  background: #f3f6fa;
+}
+
+.export-markets-heading {
+  max-width: 760px;
+  margin-bottom: 50px;
+}
+
+.export-markets-heading p {
+  max-width: 690px;
+  margin: 20px 0 0;
+  color: #6c8095;
+  font-size: 15.5px;
+  line-height: 1.85;
+}
+
+.export-region-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.export-region-card {
+  position: relative;
+  min-height: 295px;
+  padding: 30px;
+  border: 1px solid #dce6ee;
+  border-radius: 18px;
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(22, 59, 91, 0.045);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.export-region-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #087eb8,
+    #39a8ce
+  );
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.export-region-card:hover {
+  transform: translateY(-7px);
+  border-color: #b9d7e7;
+  box-shadow: 0 20px 45px rgba(23, 63, 104, 0.11);
+}
+
+.export-region-card:hover::before {
+  opacity: 1;
+}
+
+.export-region-number {
+  display: block;
+  margin-bottom: 22px;
+  color: #a7baca;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.export-region-line {
+  width: 42px;
+  height: 3px;
+  margin-bottom: 30px;
+  border-radius: 999px;
+  background: #087eb8;
+}
+
+.export-region-card h3 {
+  margin: 0 0 13px;
+  color: #173f68;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.export-region-card p {
+  margin: 0;
+  color: #708399;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.export-region-arrow {
+  position: absolute;
+  right: 27px;
+  bottom: 22px;
+  color: #087eb8;
+  font-size: 21px;
+  font-weight: 700;
+  transition: transform 0.25s ease;
+}
+
+.export-region-card:hover .export-region-arrow {
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   CAPABILITIES
+========================================================= */
+
+.export-capabilities {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.export-capabilities-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 85px;
+  align-items: center;
+}
+
+.export-capabilities-content {
+  max-width: 570px;
+}
+
+.export-capabilities-content p {
+  margin: 20px 0 0;
+  color: #6b8096;
+  font-size: 15.5px;
+  line-height: 1.9;
+}
+
+.export-markets-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 30px;
+  padding: 14px 22px;
+  border: 1px solid #087eb8;
+  border-radius: 9px;
+  background: #087eb8;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 750;
+  box-shadow: 0 8px 20px rgba(8, 126, 184, 0.18);
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.export-markets-button:hover {
+  background: #066b9c;
+  border-color: #066b9c;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(8, 126, 184, 0.24);
+}
+
+.export-markets-button span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* =========================================================
+   CAPABILITY LIST
+========================================================= */
+
+.export-capability-list {
+  border-top: 1px solid #dce7ee;
+}
+
+.export-capability-item {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  gap: 15px;
+  align-items: center;
+  padding: 20px 6px;
+  border-bottom: 1px solid #dce7ee;
+  transition: padding 0.2s ease, background 0.2s ease;
+}
+
+.export-capability-item:hover {
+  padding-left: 10px;
+  padding-right: 10px;
+  background: #f8fbfd;
+}
+
+.export-capability-check {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e7f6ef;
+  color: #16865a;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.export-capability-text {
+  color: #3f5e79;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+.export-capability-number {
+  color: #9aabba;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =========================================================
+   CTA SECTION
+========================================================= */
+
+.export-markets-cta-section {
+  padding: 85px 0;
+  background: #f3f6fa;
+}
+
+.export-markets-cta-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 58px 62px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  background:
+    linear-gradient(
+      135deg,
+      #092e4e 0%,
+      #075b84 62%,
+      #08749b 100%
+    );
+  overflow: hidden;
+  box-shadow: 0 24px 55px rgba(13, 58, 91, 0.17);
+}
+
+.export-markets-cta-card::after {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  right: -125px;
+  top: -155px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.export-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.export-cta-content .export-markets-eyebrow {
+  color: #9eddf5;
+}
+
+.export-cta-content h2 {
+  margin: 0 0 15px;
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 34px);
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.export-cta-content p {
+  margin: 0;
+  color: #c9dfeb;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.export-markets-cta-button {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  flex-shrink: 0;
+  min-height: 50px;
+  padding: 14px 23px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 9px;
+  background: #ffffff;
+  color: #075f89;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 750;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.export-markets-cta-button:hover {
+  background: #edf8fc;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.export-markets-cta-button span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.export-markets-button:focus-visible,
+.export-markets-cta-button:focus-visible {
+  outline: 3px solid rgba(8, 126, 184, 0.25);
+  outline-offset: 3px;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+  .export-region-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .export-intro-grid,
+  .export-capabilities-grid {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+
+  .export-capabilities-content {
+    max-width: 760px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+  .export-markets-hero {
+    min-height: 480px;
+  }
+
+  .export-markets-hero-content {
+    padding: 78px 0;
+  }
+
+  .export-markets-hero h1 {
+    font-size: 43px;
+    letter-spacing: -1.2px;
+  }
+
+  .export-markets-hero p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .export-markets-intro,
+  .export-markets-regions,
+  .export-capabilities {
+    padding: 68px 0;
+  }
+
+  .export-intro-grid h2,
+  .export-markets-heading h2,
+  .export-capabilities-content h2 {
+    font-size: 32px;
+  }
+
+  .export-markets-cta-section {
+    padding: 65px 0;
+  }
+
+  .export-markets-cta-card {
+    padding: 42px 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — SMALL MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .export-markets-container,
+  .export-markets-hero-content {
+    width: 88%;
+  }
+
+  .export-markets-hero h1 {
+    font-size: 36px;
+    line-height: 1.12;
+  }
+
+  .export-markets-hero p {
+    font-size: 15px;
+  }
+
+  .export-region-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .export-region-card {
+    min-height: auto;
+    padding: 27px;
+  }
+
+  .export-capability-item {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .export-capability-number {
+    display: none;
+  }
+
+  .export-markets-cta-card {
+    padding: 36px 25px;
+    border-radius: 16px;
+  }
+
+  .export-cta-content h2 {
+    font-size: 27px;
+  }
+
+  .export-markets-cta-button {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .export-region-card,
+  .export-region-arrow,
+  .export-markets-button,
+  .export-markets-cta-button,
+  .export-capability-item {
+    transition: none;
+  }
+}

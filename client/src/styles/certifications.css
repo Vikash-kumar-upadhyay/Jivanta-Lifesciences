@@ -1,0 +1,697 @@
+/* =========================================================
+   JIVANTA-LIFESCIENCES
+   CERTIFICATIONS / QUALITY & COMPLIANCE
+   PROFESSIONAL UI
+========================================================= */
+
+.certifications-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f7fa;
+  color: #173f68;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.certifications-hero {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #082d4d 0%,
+      #104d74 52%,
+      #087eae 100%
+    );
+}
+
+.certifications-hero::before,
+.certifications-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.certifications-hero::before {
+  width: 620px;
+  height: 620px;
+  right: -180px;
+  top: -260px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.certifications-hero::after {
+  width: 420px;
+  height: 420px;
+  right: 60px;
+  bottom: -300px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.certifications-hero-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.certifications-hero-content {
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 95px 0;
+}
+
+.certifications-badge {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 24px;
+  padding: 8px 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #d9f3ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+
+  backdrop-filter: blur(8px);
+}
+
+.certifications-hero h1 {
+  max-width: 880px;
+
+  margin: 0 0 22px;
+
+  color: #ffffff;
+
+  font-size: clamp(42px, 5vw, 58px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.7px;
+}
+
+.certifications-hero p {
+  max-width: 740px;
+
+  margin: 0;
+
+  color: #d5e8f3;
+
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   COMMON SECTION
+========================================================= */
+
+.certifications-section {
+  width: 100%;
+  padding: 90px 0;
+  background: #ffffff;
+}
+
+.certifications-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.certifications-section-heading {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+
+.certifications-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 13px;
+
+  color: #087eb8;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.certifications-section-heading h2,
+.framework-content h2 {
+  margin: 0 0 17px;
+
+  color: #173f68;
+
+  font-size: 40px;
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -0.9px;
+}
+
+.certifications-section-heading p,
+.framework-content p {
+  margin: 0;
+
+  color: #667d97;
+
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   CERTIFICATION CARDS
+========================================================= */
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.certification-card {
+  position: relative;
+
+  min-height: 305px;
+
+  padding: 30px 27px;
+
+  border: 1px solid #e1eaf1;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 25px rgba(23, 63, 104, 0.045);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.certification-card::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    #087eb8,
+    #39a8d0
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.25s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-7px);
+
+  border-color: #b9d9e8;
+
+  box-shadow:
+    0 20px 45px rgba(23, 63, 104, 0.11);
+}
+
+.certification-card:hover::after {
+  opacity: 1;
+}
+
+.certification-number {
+  position: absolute;
+
+  top: 18px;
+  right: 21px;
+
+  color: #e9f1f6;
+
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.certification-card-icon {
+  position: relative;
+  z-index: 1;
+
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 27px;
+
+  border: 1px solid #d9edf5;
+  border-radius: 13px;
+
+  background: #edf8fc;
+
+  color: #0781bb;
+
+  font-size: 21px;
+  font-weight: 800;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.certification-card:hover .certification-card-icon {
+  transform: translateY(-2px);
+
+  background: #e3f4fa;
+}
+
+.certification-card h3 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0 0 12px;
+
+  color: #173f68;
+
+  font-size: 19px;
+  line-height: 1.35;
+  font-weight: 750;
+}
+
+.certification-card p {
+  position: relative;
+  z-index: 1;
+
+  margin: 0;
+
+  color: #71849a;
+
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   FRAMEWORK SECTION
+========================================================= */
+
+.certifications-framework {
+  width: 100%;
+  padding: 90px 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f4f8fb 0%,
+      #f8fafc 100%
+    );
+}
+
+.certifications-framework-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+
+  gap: 75px;
+
+  align-items: center;
+}
+
+.framework-content {
+  max-width: 560px;
+}
+
+.framework-content h2 {
+  font-size: 39px;
+}
+
+.framework-list {
+  border-top: 1px solid #dce7ee;
+
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.framework-list-item {
+  display: grid;
+
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+
+  gap: 15px;
+
+  align-items: center;
+
+  padding: 18px 6px;
+
+  border-bottom: 1px solid #dce7ee;
+
+  color: #3f5e79;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  transition:
+    background 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.framework-list-item:hover {
+  background: rgba(255, 255, 255, 0.8);
+  padding-left: 10px;
+}
+
+.framework-check {
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f6ef;
+  color: #16865a;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.framework-list-item small {
+  color: #94a7b7;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+/* =========================================================
+   CTA BUTTON
+========================================================= */
+
+.certifications-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-top: 30px;
+
+  padding: 14px 21px;
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  background: #087eb8;
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 20px rgba(8, 126, 184, 0.18);
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.certifications-cta:hover {
+  background: #066b9c;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(8, 126, 184, 0.23);
+}
+
+.certifications-cta span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* =========================================================
+   BOTTOM CTA
+========================================================= */
+
+.certifications-bottom-cta {
+  width: 100%;
+  padding: 80px 0;
+
+  background: #ffffff;
+}
+
+.certifications-cta-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 45px;
+
+  padding: 55px 60px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #0b375b 0%,
+      #075f89 100%
+    );
+
+  box-shadow:
+    0 20px 50px rgba(13, 58, 91, 0.14);
+
+  overflow: hidden;
+}
+
+.certifications-cta-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 280px;
+  height: 280px;
+
+  right: -110px;
+  bottom: -170px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 50%;
+}
+
+.certifications-cta-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.certifications-cta-card .certifications-eyebrow {
+  color: #9eddf5;
+}
+
+.certifications-cta-card h2 {
+  margin: 0 0 14px;
+
+  color: #ffffff;
+
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.certifications-cta-card p {
+  max-width: 680px;
+
+  margin: 0;
+
+  color: #c9dfeb;
+
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.certifications-cta-light {
+  flex-shrink: 0;
+
+  border-color: #ffffff;
+
+  background: #ffffff;
+  color: #075f89;
+
+  box-shadow: none;
+}
+
+.certifications-cta-light:hover {
+  background: #edf8fc;
+  color: #075f89;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .certifications-framework-grid {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .framework-content {
+    max-width: 760px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+  .certifications-hero {
+    min-height: 450px;
+  }
+
+  .certifications-hero-content {
+    width: 88%;
+    padding: 70px 0;
+  }
+
+  .certifications-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+
+  .certifications-hero p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .certifications-section,
+  .certifications-framework {
+    padding: 65px 0;
+  }
+
+  .certifications-container {
+    width: 88%;
+  }
+
+  .certifications-section-heading h2,
+  .framework-content h2 {
+    font-size: 32px;
+  }
+
+  .certifications-cta-card {
+    padding: 42px 30px;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 30px;
+  }
+
+  .certifications-cta-card h2 {
+    font-size: 28px;
+  }
+
+  .certifications-cta-light {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — SMALL MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certifications-hero {
+    min-height: 420px;
+  }
+
+  .certifications-hero h1 {
+    font-size: 36px;
+  }
+
+  .certifications-hero p {
+    font-size: 15px;
+  }
+
+  .certification-card {
+    min-height: auto;
+    padding: 28px 24px;
+  }
+
+  .certification-card-icon {
+    margin-bottom: 22px;
+  }
+
+  .certifications-cta-card {
+    padding: 35px 24px;
+    border-radius: 15px;
+  }
+
+  .certifications-cta-card h2 {
+    font-size: 25px;
+  }
+
+  .framework-list-item {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+
+  .framework-list-item small {
+    display: none;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .certification-card,
+  .certification-card-icon,
+  .framework-list-item,
+  .certifications-cta {
+    transition: none;
+  }
+
+  .certification-card:hover,
+  .certifications-cta:hover {
+    transform: none;
+  }
+}
