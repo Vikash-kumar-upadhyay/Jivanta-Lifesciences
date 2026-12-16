@@ -236,11 +236,14 @@ setProducts(data.products || []);
 
                     {product.image ? (
 
-  <img
-    src={`http://localhost:5000${product.image}`}
-    alt={product.name}
-  />
-
+  // <img
+  //   src={`http://localhost:5000${product.image}`}
+  //   alt={product.name}
+  // />
+<img
+  src={`https://jivanta-lifesciences.onrender.com${product.image}`}
+  alt={product.name}
+/>
 ) : (
 
                       <div className="product-image-placeholder">
